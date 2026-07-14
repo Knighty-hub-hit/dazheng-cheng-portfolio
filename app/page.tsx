@@ -154,7 +154,7 @@ export default function Home() {
           <div className="hero-actions">
             <a
               className="button button-primary"
-              href="/dazheng-cheng-resume.pdf"
+              href="./dazheng-cheng-resume.pdf"
               download
             >
               Download résumé <span>↓</span>
